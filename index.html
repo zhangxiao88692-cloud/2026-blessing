@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>冯亚波新春祝福</title>
+    
+    <meta name="description" content="春安夏祺，秋绥冬禧，新年胜旧年">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700&display=swap">
+    <style>
+        /* 原有样式完全保持不变 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #5d4037;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 253, 231, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(183, 149, 11, 0.3);
+            padding: 35px 40px;
+            position: relative;
+            overflow: hidden;
+            border: 12px double #d84315;
+        }
+        
+        .golden-border {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #ffd700, #ffab00, #ffd700);
+            z-index: 10;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+            position: relative;
+        }
+        
+        .title {
+            font-family: 'Ma Shan Zheng', cursive;
+            font-size: 3.2rem;
+            color: #bf360c;
+            text-shadow: 3px 3px 0 #ffd54f;
+            margin-bottom: 15px;
+            letter-spacing: 8px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .title::before, .title::after {
+            content: "✦";
+            color: #ff9800;
+            font-size: 2rem;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        
+        .title::before {
+            left: -50px;
+        }
+        
+        .title::after {
+            right: -50px;
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            color: #8d6e63;
+            font-weight: 700;
+            font-style: italic;
+        }
+        
+        .content-box {
+            position: relative;
+            padding: 25px;
+            background: rgba(255, 248, 225, 0.8);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            border: 2px dashed #ffb74d;
+            z-index: 2;
+        }
+        
+        .greeting {
+            line-height: 1.9;
+            font-size: 1.15rem;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+        
+        .metaphor-section {
+            background: rgba(255, 243, 224, 0.9);
+            border-left: 5px solid #ff9800;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .metaphor-title {
+            color: #e65100;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .metaphor-title::before {
+            content: "✦";
+            margin-right: 10px;
+            color: #ff9800;
+        }
+        
+        .metaphor-text {
+            font-style: italic;
+            color: #5d4037;
+        }
+        
+        .signature {
+            text-align: right;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #bf360c;
+            margin-top: 25px;
+            padding-right: 20px;
+            position: relative;
+        }
+        
+        .signature::before {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 50%;
+            width: 100px;
+            height: 2px;
+            background: linear-gradient(to left, #bf360c, transparent);
+        }
+        
+        /* 小米粒子动画 */
+        .millet-particle {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, #ffd54f, #ff9800);
+            pointer-events: none;
+            z-index: 1;
+            box-shadow: 0 0 8px #ffb300;
+        }
+        
+        .millet-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        
+        .decoration {
+            position: absolute;
+            z-index: 0;
+            opacity: 0.7;
+        }
+        
+        .decoration-1 {
+            top: 10%;
+            right: 5%;
+            width: 100px;
+            height: 100px;
+            transform: rotate(20deg);
+        }
+        
+        .decoration-2 {
+            bottom: 10%;
+            left: 5%;
+            width: 100px;
+            height: 100px;
+            transform: rotate(-15deg);
+        }
+        
+        .golden-symbol {
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 3px 5px rgba(255, 152, 0, 0.5));
+        }
+        
+        .action-btn {
+            display: block;
+            margin: 30px auto 0;
+            padding: 14px 35px;
+            background: linear-gradient(135deg, #ff9800, #f57c00);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(255, 152, 0, 0.4);
+            position: relative;
+            overflow: hidden;
+            z-index: 2;
+        }
+        
+        .action-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 152, 0, 0.6);
+        }
+        
+        .action-btn::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: 0.5s;
+        }
+        
+        .action-btn:hover::before {
+            left: 100%;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .title {
+                font-size: 2.5rem;
+                letter-spacing: 5px;
+            }
+            
+            .title::before, .title::after {
+                font-size: 1.5rem;
+            }
+            
+            .title::before {
+                left: -35px;
+            }
+            
+            .title::after {
+                right: -35px;
+            }
+            
+            .container {
+                padding: 25px;
+            }
+            
+            .content-box {
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .title {
+                font-size: 2rem;
+                letter-spacing: 3px;
+            }
+            
+            .title::before, .title::after {
+                display: none;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .greeting {
+                font-size: 1rem;
+            }
+        }
+        
+        /* 祝福语动画 */
+        .blessing-text {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .highlight {
+            color: #e65100;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(255, 193, 7, 0.5);
+        }
+        
+        /* 特定高亮样式 */
+        .special-highlight {
+            color: #d84315;
+            font-weight: bold;
+            font-style: italic;
+            background: linear-gradient(transparent 70%, #ffecb3 70%);
+            padding: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div style="display:none; width:0px; height:0px; overflow:hidden;">
+        <img src="https://via.placeholder.com/400x400.png?text=HappyNewYear" alt="封面图">
+    </div>
+    <div class="container">
+        <div class="golden-border"></div>
+        
+        <div class="decoration decoration-1">
+            <svg class="golden-symbol" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="45" fill="url(#goldGradient)" stroke="#ff9800" stroke-width="3"/>
+                <text x="50" y="60" text-anchor="middle" font-family="'Ma Shan Zheng', cursive" font-size="50" fill="#fff3e0">豐</text>
+                <defs>
+                    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffd54f" />
+                        <stop offset="100%" stop-color="#ff9800" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+        
+        <div class="decoration decoration-2">
+            <svg class="golden-symbol" viewBox="0 0 100 100">
+                <polygon points="50,10 61,35 88,35 66,52 73,78 50,63 27,78 34,52 12,35 39,35" fill="url(#goldGradient2)" stroke="#ff9800" stroke-width="3"/>
+                <text x="50" y="60" text-anchor="middle" font-family="'Ma Shan Zheng', cursive" font-size="35" fill="#fff3e0">春</text>
+                <defs>
+                    <linearGradient id="goldGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffb300" />
+                        <stop offset="100%" stop-color="#ff8f00" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+        
+        <div class="millet-container" id="milletContainer"></div>
+        
+        <div class="header">
+            <h1 class="title">新春纳福</h1>
+            <div class="subtitle">愿您的生活如黄小米金黄般灿烂，饱满般丰盈</div>
+        </div>
+        
+        <div class="content-box">
+            <div class="greeting">
+                <p>亲爱的朋友们：</p>
+                <p>新春佳节，万象更新。在此喜庆时刻，我谨以最诚挚的心意，为您送上最温暖的祝福。</p>
+                
+                <div class="metaphor-section">
+                    <div class="metaphor-title">生活如金黄</div>
+                    <p class="metaphor-text">愿您的生活如那<span class="special-highlight">饱满的金黄颗粒</span>，每一日都充满温暖与希望，在阳光下熠熠生辉，散发着朴实而珍贵的芬芳。</p>
+                </div>
+                
+                <div class="metaphor-section">
+                    <div class="metaphor-title">事业如沃土</div>
+                    <p class="metaphor-text">愿您的事业如<span class="highlight">滋养的沃土</span>，深深扎根，稳稳成长。像那谦逊的谷物，不张扬却结出最丰硕的果实，年复一年，收获满满。</p>
+                </div>
+                
+                <div class="metaphor-section">
+                    <div class="metaphor-title">家庭如满仓</div>
+                    <p class="metaphor-text">愿您的家庭如<span class="highlight">丰盈的粮仓</span>，满满当当，和和睦睦。每一份温情都如谷物般实在，每一刻欢笑都如丰收般喜悦。</p>
+                </div>
+                
+                <div class="metaphor-section">
+                    <div class="metaphor-title">健康如精粹</div>
+                    <p class="metaphor-text">愿您的健康如<span class="highlight">天然的精华</span>，纯粹而有力。像那历经四季仍不改本色的品质，滋养身心，活力永驻。</p>
+                </div>
+                
+                <p>新春的钟声即将敲响，让我们怀揣着对美好生活的向往，像那谦逊而珍贵的谷物一样，在新的一年里脚踏实地，收获满满。</p>
+                <p>衷心祝福您和您的家人：新春快乐，阖家幸福，万事如意！</p>
+                
+                <div class="signature">—— 冯亚波 敬贺</div>
+            </div>
+        </div>
+        
+        <button class="action-btn" id="sendBlessing">传递祝福</button>
+    </div>
+
+    <script>
+        // 创建小米粒子动画
+        function createMilletParticles() {
+            const container = document.getElementById('milletContainer');
+            
+            // 创建80个小米粒子
+            for (let i = 0; i < 80; i++) {
+                const millet = document.createElement('div');
+                millet.className = 'millet-particle';
+                
+                // 随机位置和大小
+                const leftPos = Math.random() * 100;
+                const size = Math.random() * 8 + 6;
+                const opacity = Math.random() * 0.5 + 0.3;
+                
+                millet.style.left = `${leftPos}%`;
+                millet.style.width = `${size}px`;
+                millet.style.height = `${size}px`;
+                millet.style.opacity = opacity;
+                
+                // 动画参数
+                const duration = Math.random() * 25 + 20;
+                const delay = Math.random() * 10;
+                const swayX = Math.random() * 60 - 30;
+                const swayY = Math.random() * 40 - 20;
+                
+                // 设置动画
+                millet.style.animation = `milletFloat ${duration}s ease-in-out ${delay}s infinite`;
+                millet.style.setProperty('--swayX', `${swayX}px`);
+                millet.style.setProperty('--swayY', `${swayY}px`);
+                millet.style.setProperty('--rotate', `${Math.random() * 360}deg`);
+                
+                container.appendChild(millet);
+            }
+        }
+        
+        // 添加小米浮动动画
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes milletFloat {
+                0% {
+                    transform: translate(0, 0) rotate(0deg);
+                    opacity: 0.3;
+                }
+                25% {
+                    transform: translate(var(--swayX), var(--swayY)) rotate(var(--rotate));
+                    opacity: 0.7;
+                }
+                50% {
+                    transform: translate(calc(var(--swayX) * -0.5), calc(var(--swayY) * 0.8)) rotate(calc(var(--rotate) * 2));
+                    opacity: 0.9;
+                }
+                75% {
+                    transform: translate(calc(var(--swayX) * 0.8), calc(var(--swayY) * -0.3)) rotate(calc(var(--rotate) * 1.5));
+                    opacity: 0.6;
+                }
+                100% {
+                    transform: translate(0, 0) rotate(0deg);
+                    opacity: 0.3;
+                }
+            }
+            
+            @keyframes goldenGlow {
+                0%, 100% {
+                    text-shadow: 1px 1px 2px rgba(255, 193, 7, 0.5);
+                }
+                50% {
+                    text-shadow: 0 0 10px #ffb300, 0 0 20px #ff9800;
+                }
+            }
+            
+            @keyframes textHighlight {
+                0%, 100% {
+                    background-size: 100% 100%;
+                }
+                50% {
+                    background-size: 100% 30%;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // 添加高亮文字动画
+        function addTextAnimation() {
+            const highlights = document.querySelectorAll('.highlight');
+            highlights.forEach((text, index) => {
+                // 设置动画延迟
+                text.style.animation = `goldenGlow 3s ease-in-out ${index * 0.5}s infinite`;
+            });
+            
+            // 为特殊高亮文字添加动画
+            const specialHighlights = document.querySelectorAll('.special-highlight');
+            specialHighlights.forEach((text, index) => {
+                text.style.animation = `textHighlight 2s ease-in-out ${index * 0.3}s infinite`;
+            });
+        }
+        
+        // 发送祝福按钮功能
+        document.getElementById('sendBlessing').addEventListener('click', function() {
+            const originalText = this.textContent;
+            this.textContent = '祝福传递中...';
+            this.disabled = true;
+            
+            // 添加庆祝小米粒子
+            createCelebrationMillet();
+            
+            // 添加文字效果
+            const greetingTexts = document.querySelectorAll('.greeting p');
+            greetingTexts.forEach((text, index) => {
+                setTimeout(() => {
+                    text.style.transition = 'all 0.5s ease';
+                    text.style.color = '#5d4037';
+                }, index * 100);
+            });
+            
+            // 3秒后恢复按钮
+            setTimeout(() => {
+                this.textContent = '祝福已传递！';
+                this.style.background = 'linear-gradient(135deg, #4CAF50, #388E3C)';
+                this.style.boxShadow = '0 6px 20px rgba(56, 142, 60, 0.4)';
+                
+                // 5秒后完全恢复
+                setTimeout(() => {
+                    this.textContent = originalText;
+                    this.style.background = 'linear-gradient(135deg, #ff9800, #f57c00)';
+                    this.style.boxShadow = '0 6px 20px rgba(255, 152, 0, 0.4)';
+                    this.disabled = false;
+                }, 2000);
+            }, 3000);
+        });
+        
+        // 创建庆祝小米粒子
+        function createCelebrationMillet() {
+            const container = document.getElementById('milletContainer');
+            
+            for(let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const millet = document.createElement('div');
+                    millet.className = 'millet-particle';
+                    
+                    const size = Math.random() * 15 + 10;
+                    millet.style.width = `${size}px`;
+                    millet.style.height = `${size}px`;
+                    millet.style.left = '50%';
+                    millet.style.top = '80%';
+                    millet.style.opacity = 1;
+                    millet.style.boxShadow = '0 0 15px #ff9800';
+                    
+                    container.appendChild(millet);
+                    
+                    // 庆祝动画
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = 2 + Math.random() * 3;
+                    const vx = Math.cos(angle) * speed;
+                    const vy = Math.sin(angle) * speed;
+                    
+                    let posX = 50;
+                    let posY = 80;
+                    let opacity = 1;
+                    let sizeCurrent = size;
+                    
+                    const celebrationAnimation = setInterval(() => {
+                        posX += vx;
+                        posY += vy;
+                        opacity -= 0.015;
+                        sizeCurrent *= 0.98;
+                        
+                        millet.style.left = `${posX}%`;
+                        millet.style.top = `${posY}%`;
+                        millet.style.opacity = opacity;
+                        millet.style.width = `${sizeCurrent}px`;
+                        millet.style.height = `${sizeCurrent}px`;
+                        
+                        if (opacity <= 0 || posY < -10 || posX < -10 || posX > 110) {
+                            clearInterval(celebrationAnimation);
+                            millet.remove();
+                        }
+                    }, 30);
+                }, i * 100);
+            }
+        }
+        
+        // 页面加载完成后初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            createMilletParticles();
+            addTextAnimation();
+            
+            // 页面加载时添加初始动画
+            setTimeout(() => {
+                createCelebrationMillet();
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
